@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fff0f5"><title>Gallery 🌼</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"></head>
+<body><div class="decor flower-a">🌸</div><div class="decor flower-b">🌷</div><header class="site-header"><a class="brand" href="index.html">🌷 دنیای مامان</a><nav><a href="index.html">Home</a><a href="message.html">Message</a><a href="more-messages.html">More Messages</a><a class="active" href="gallery.html">Gallery</a></nav></header>
+<main class="wrap"><section class="page-heading"><div class="eyebrow">گالری گل‌گلی</div><h1>Gallery 🌼</h1><p>فعلاً چند قاب بامزه و گل‌گلی؛ می‌تونی بعداً عکس‌های دلخواهت رو جایگزینشون کنی.</p></section>
+<section class="gallery-grid"><div class="gallery-tile pink"><span>🌸</span><b>یک عالمه گل برای مامان</b></div><div class="gallery-tile peach"><span>💐</span><b>دسته‌گل آشتی‌کنون</b></div><div class="gallery-tile lilac"><span>🌷</span><b>لبخند مامان</b></div><div class="gallery-tile cream"><span>💗</span><b>کلی عشق و محبت</b></div><div class="gallery-tile lilac"><span>🦋</span><b>روزهای قشنگ</b></div><div class="gallery-tile pink"><span>🌼</span><b>بهترین مامان دنیا</b></div></section>
+<p class="gallery-tip">برای گذاشتن عکس واقعی، فایل عکس‌ها را داخل پوشه‌ی <code>assets</code> قرار بده و بعد می‌توانیم قاب‌ها را به عکس تبدیل کنیم.</p></main><footer>هر قاب، یک بهانه برای لبخند مامان 💗</footer><script src="assets/app.js"></script><script>
+(() => { const key = new URLSearchParams(location.search).get("key"); if (!key) return; document.querySelectorAll("a[href]").forEach(a => { const u = new URL(a.getAttribute("href"), location.href); if (u.origin === location.origin && !u.searchParams.has("key")) { u.searchParams.set("key", key); a.href = u.pathname + u.search + u.hash; } }); })();
+</script></body></html>

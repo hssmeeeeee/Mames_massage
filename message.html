@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fff0f5"><title>پیام اصلی 💌</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"></head>
+<body><div class="decor flower-a">🌸</div><div class="decor flower-b">🌷</div><header class="site-header"><a class="brand" href="index.html">🌷 دنیای مامان</a><nav><a href="index.html">Home</a><a class="active" href="message.html">Message</a><a href="more-messages.html">More Messages</a><a href="gallery.html">Gallery</a></nav></header>
+<main class="wrap"><section class="card message-card"><div class="flower-line">✿ ❀ ✿</div><div class="eyebrow">یک پیام خیلی مهم برای مامان</div><h1>مامان جان... 🌷</h1><p class="big-message">مامان من گوه خوردم ترو خدا منو ببخش من بی گناه هستم🤣</p><p>قول می‌دم از این به بعد قبل از هر شیطنتی، حداقل سه ثانیه فکر کنم... شاید هم دو ثانیه! 😇</p><div class="flower-line">🌸 🌼 🌷</div><a class="main-button" href="more-messages.html">ادامه‌ی عذرخواهی‌ها ←</a></section></main><footer>پایان پیام؟ نه هنوز! 💗</footer><script src="assets/app.js"></script><script>
+(() => { const key = new URLSearchParams(location.search).get("key"); if (!key) return; document.querySelectorAll("a[href]").forEach(a => { const u = new URL(a.getAttribute("href"), location.href); if (u.origin === location.origin && !u.searchParams.has("key")) { u.searchParams.set("key", key); a.href = u.pathname + u.search + u.hash; } }); })();
+</script></body></html>
